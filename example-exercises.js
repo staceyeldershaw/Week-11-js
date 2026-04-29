@@ -3,6 +3,7 @@ let cars = ["Holden", "Datsun", "Ford Falcon"];
 let money = [10000,20,500,1,2];
 
 
+
 names.push("Harrison");
 names.push("Ehab");
 names.push("Kingston")
